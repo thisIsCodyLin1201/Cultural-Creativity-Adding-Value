@@ -95,7 +95,7 @@ export const albums: Album[] = [
   {
     id: 'love-all-serve-all',
     name: 'LOVE ALL SERVE ALL',
-    coverImage: 'image_2',
+    coverImage: image_2,
     concept: '這張專輯代表著愛與服務的精神，藤井風用音樂傳達對世界的關懷與愛。每一首歌都充滿了溫暖與希望，鼓勵聽眾去愛所有人，服務所有人... read more',
     fullConcept: '《LOVE ALL SERVE ALL》是藤井風的第二張錄音室專輯，於2022年發行。這張專輯延續了他一貫的音樂風格，融合了靈魂樂、放克和流行音樂元素。專輯的主題圍繞著無條件的愛與服務精神展開，藤井風希望通過音樂傳達一種普世的愛，鼓勵人們以開放的心態去接納和幫助他人。這張專輯不僅在音樂上更加成熟，在歌詞的深度和情感的表達上也達到了新的高度。',
     releaseDate: '2022 年 3 月 23 日',
@@ -137,7 +137,7 @@ export const albums: Album[] = [
   {
     id: 'help-ever-hurt-never',
     name: 'HELP EVER HURT NEVER',
-    coverImage: 'image_3',
+    coverImage: image_3,
     concept: '藤井風的首張專輯，以「永遠幫助、永不傷害」為核心理念，展現了他獨特的音樂風格與人生哲學。這張專輯奠定了他在日本音樂界的地位... read more',
     fullConcept: '《HELP EVER HURT NEVER》是藤井風於2020年發行的首張錄音室專輯。專輯標題來自他父親的座右銘，意為「永遠幫助他人，永不傷害他人」。這張專輯充分展現了藤井風多元的音樂才華，融合了R&B、靈魂樂、爵士和流行音樂等多種風格。專輯中的歌曲既有深刻的人生思考，也有輕鬆愉快的旋律，完美體現了他獨特的音樂個性。這張專輯不僅在商業上取得了巨大成功，也確立了藤井風作為新生代音樂人的重要地位。',
     releaseDate: '2020 年 5 月 20 日',
