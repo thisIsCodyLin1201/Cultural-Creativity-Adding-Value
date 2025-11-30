@@ -1,4 +1,6 @@
-import image_3f94fd25bc287194f111b952f71752eacfb43acc from 'figma:asset/3f94fd25bc287194f111b952f71752eacfb43acc.png';
+import image_1 from './assets/image_1.png';
+import image_2 from './assets/image_2.png';
+import image_3 from './assets/image_3.png';
 import { useState } from 'react';
 import { AlbumPage } from './components/AlbumPage';
 import { GamePage } from './components/GamePage';
@@ -27,7 +29,7 @@ export const albums: Album[] = [
   {
     id: 'prema',
     name: 'PREMA',
-    coverImage: image_3f94fd25bc287194f111b952f71752eacfb43acc,
+    coverImage: image_1,
     concept: '「在構思第三張專輯之前，我必須先問自己幾個問題。」談到《Prema》時，藤井風告訴 Apple Music：「這會不會是我最後一張專輯呢？我希望它是什麼樣子？若少做哪些事會讓我感到後悔？」自前作《LOVE ALL SERVE ALL》發行後的三年半... read more',
     fullConcept: '「在構思第三張專輯之前，我必須先問自己幾個問題。」談到《Prema》時，藤井風告訴 Apple Music：「這會不會是我最後一張專輯呢？我希望它是什麼樣子？若少做哪些事會讓我感到後悔？」自前作《LOVE ALL SERVE ALL》發行後的三年半裡，他取得無數成就，不僅在日本舉辦體育場演唱會，也多次展開海外巡演，而且每當推出新單曲，總能觸動人心、引發強烈共鳴。雖然聲望日益高漲，但他也坦言自己在製作專輯時曾深陷困境：「我已經燃燒殆盡，沒有任何積蓄；音樂生涯隨時可能終止。」他在無盡的空虛裡徘徊，不斷向自己發問，直到尋見清晰的聲音：「我的答案是，我想做一張全英文專輯，把那些在我心中沉甸甸、最喜愛的歌曲都收錄其中。」\n立志進軍國際樂壇的藤井風，2024 年與美國唱片單曲 (Republic Records) 簽約，並於洛杉磯製作此輯。主要製作人是以打造 NewJeans 闖名的 250°。全篇皆為英語歌詞，承載他歷經掙扎後的體悟，這份心境也體現在作品標題上。他解釋道：「『Prema』在梵文中意指無私的『靈性之愛』。至高的愛，這個詞一直在我心中，我覺得對我非常意義深刻。」因為這份深刻、堅定的愛，神入一首歌時我完成這部作品。在生命某個階段，我每天都祈禱神能完成它，因為我自己並不想做。神完成了祂應做的事。」最後總結的主打歌曲，凝聚了他對世界的愛與祈禱。',
     releaseDate: '2025 年 9 月 5 日',
@@ -93,7 +95,7 @@ export const albums: Album[] = [
   {
     id: 'love-all-serve-all',
     name: 'LOVE ALL SERVE ALL',
-    coverImage: 'https://images.unsplash.com/photo-1644855640845-ab57a047320e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtdXNpYyUyMGFsYnVtJTIwY292ZXJ8ZW58MXx8fHwxNzY0NDk5ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    coverImage: 'image_2',
     concept: '這張專輯代表著愛與服務的精神，藤井風用音樂傳達對世界的關懷與愛。每一首歌都充滿了溫暖與希望，鼓勵聽眾去愛所有人，服務所有人... read more',
     fullConcept: '《LOVE ALL SERVE ALL》是藤井風的第二張錄音室專輯，於2022年發行。這張專輯延續了他一貫的音樂風格，融合了靈魂樂、放克和流行音樂元素。專輯的主題圍繞著無條件的愛與服務精神展開，藤井風希望通過音樂傳達一種普世的愛，鼓勵人們以開放的心態去接納和幫助他人。這張專輯不僅在音樂上更加成熟，在歌詞的深度和情感的表達上也達到了新的高度。',
     releaseDate: '2022 年 3 月 23 日',
@@ -135,7 +137,7 @@ export const albums: Album[] = [
   {
     id: 'help-ever-hurt-never',
     name: 'HELP EVER HURT NEVER',
-    coverImage: 'https://images.unsplash.com/photo-1687359927083-cdaaa019accf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZCUyMHJldHJvfGVufDF8fHx8MTc2NDM5NDYxNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    coverImage: 'image_3',
     concept: '藤井風的首張專輯，以「永遠幫助、永不傷害」為核心理念，展現了他獨特的音樂風格與人生哲學。這張專輯奠定了他在日本音樂界的地位... read more',
     fullConcept: '《HELP EVER HURT NEVER》是藤井風於2020年發行的首張錄音室專輯。專輯標題來自他父親的座右銘，意為「永遠幫助他人，永不傷害他人」。這張專輯充分展現了藤井風多元的音樂才華，融合了R&B、靈魂樂、爵士和流行音樂等多種風格。專輯中的歌曲既有深刻的人生思考，也有輕鬆愉快的旋律，完美體現了他獨特的音樂個性。這張專輯不僅在商業上取得了巨大成功，也確立了藤井風作為新生代音樂人的重要地位。',
     releaseDate: '2020 年 5 月 20 日',
