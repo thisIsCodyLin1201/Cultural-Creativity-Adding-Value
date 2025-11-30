@@ -3,7 +3,7 @@ import { Play, Pause, Volume2 } from 'lucide-react';
 import { Button } from './ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from './ui/dialog';
 import { Album, Song } from '../App';
-import { MusicPlayer } from './MusicPlayer';
+import { SpotifyPlayer } from './SpotifyPlayer';
 
 interface GamePageProps {
   album: Album;
@@ -81,6 +81,11 @@ export function GamePage({ album, onBack }: GamePageProps) {
 
   return (
     <div className="min-h-screen bg-neutral-100 p-8">
+      <SpotifyPlayer 
+        currentSong={currentPlayingSong}
+        onClose={() => setCurrentPlayingSong(null)}
+      />
+      
       <div className="max-w-7xl mx-auto">
         <div className="mb-6 flex items-center justify-between">
           <Button variant="outline" onClick={onBack}>
@@ -181,13 +186,22 @@ export function GamePage({ album, onBack }: GamePageProps) {
                     <span className="text-neutral-700">{index + 1}.</span>
                     <span>{song.title}</span>
                   </div>
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => setShowLearnMore(song.id)}
-                  >
-                    Learn More
-                  </Button>
+                  <div className="flex items-center gap-2">
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      onClick={() => setShowLearnMore(song.id)}
+                    >
+                      Learn More
+                    </Button>
+                    <button
+                      onClick={() => setCurrentPlayingSong(song)}
+                      className="hover:opacity-70 transition-opacity p-1"
+                      aria-label={`播放 ${song.title}`}
+                    >
+                      <Play className="w-4 h-4 fill-current text-green-600" />
+                    </button>
+                  </div>
                 </div>
               ))}
             </div>

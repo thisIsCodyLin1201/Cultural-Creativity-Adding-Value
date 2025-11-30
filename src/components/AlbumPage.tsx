@@ -4,7 +4,7 @@ import { Button } from './ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from './ui/dialog';
 import { Album, Song } from '../App';
-import { MusicPlayer } from './MusicPlayer';
+import { SpotifyPlayer } from './SpotifyPlayer';
 
 interface AlbumPageProps {
   album: Album;
@@ -21,12 +21,15 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
     setCurrentSong(song);
   };
 
+  const handleClosePlayer = () => {
+    setCurrentSong(null);
+  };
+
   return (
     <div className="max-w-7xl mx-auto p-8">
-      <MusicPlayer 
-        currentSong={currentSong} 
-        artistName="藤井風" 
-        albumName={album.name}
+      <SpotifyPlayer 
+        currentSong={currentSong}
+        onClose={handleClosePlayer}
       />
       
       {/* Header */}
