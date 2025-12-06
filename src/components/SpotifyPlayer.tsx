@@ -26,17 +26,18 @@ export function SpotifyPlayer({ currentSong }: SpotifyPlayerProps) {
   const embedUrl = `https://open.spotify.com/embed/track/${trackId}?utm_source=generator&theme=0`;
 
   return (
-    <iframe
-      key={iframeKey}
-      src={embedUrl}
-      width="0"
-      height="0"
-      frameBorder="0"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      loading="lazy"
-      title={`Spotify Background Player - ${currentSong.title}`}
-      className="hidden"
-      style={{ display: 'none', position: 'absolute', left: '-9999px' }}
-    />
+    <div className="fixed bottom-4 right-4 z-50">
+      <iframe
+        key={iframeKey}
+        src={embedUrl}
+        width="300"
+        height="80"
+        frameBorder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy"
+        title={`Spotify Player - ${currentSong.title}`}
+        className="rounded-lg shadow-lg"
+      />
+    </div>
   );
 }

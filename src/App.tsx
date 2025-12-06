@@ -49,56 +49,56 @@ export const albums: Album[] = [
         title: 'I Need U Back',
         duration: '3:06',
         description: '這首歌直接表達了我精疲力竭的狀態，以及對人生新方向的渴望。Jam & Lewis 在 80 年代 末到 90 年代初的製作風格深深啟發了我。宏大的節拍與熱情的旋律，給了我推動這張新專輯必須重拾的能量。它可以說是其中最具個人色彩的一首歌。',
-        spotifyUri: 'spotify:track:5M0xzzKGqW5aNfqhVGVhXP'
+        spotifyUri: 'spotify:track:2D7Bqzfa2pJqa0LUftrVgx'
       },
       {
         id: 'hachiko',
         title: 'Hachikō',
         duration: '4:30',
         description: '這首歌展現了我玩心與挑戰新事物的意願。我從沒試過從電影拍攝開始創作，但製作團隊讓我嘗試，結果成品又酷又有型。『八公』(Hachiko) 就是那隻在主人去世後，仍等候超過九年的忠犬。',
-        spotifyUri: 'spotify:track:0mTySiktAXOiKYKqoTjmNF'
+        spotifyUri: 'spotify:track:3Aj0zsny1zlTLevRxfEEKc'
       },
       {
         id: 'love-like-this',
         title: 'Love Like This',
         duration: '4:20',
         description: '描述一種純粹而強烈的愛情感受。',
-        spotifyUri: 'spotify:track:3nU5wWR7zXCKcxWqDOH0Vk'
+        spotifyUri: 'spotify:track:45uzEq3hAOy8uayrvDLY2C'
       },
       {
         id: 'prema',
         title: 'Prema',
         duration: '4:22',
         description: '專輯同名曲，探索愛的本質與意義。',
-        spotifyUri: 'spotify:track:3F7JIu6Yk1LJXfRF7CcBql'
+        spotifyUri: 'spotify:track:0IByNT868RxZwmcj1rQgno'
       },
       {
         id: 'it-aint-over',
         title: "It Ain't Over",
         duration: '4:59',
         description: '我從未在自己的作品裡吹奏過薩克斯風，但製作人 250 提出這個想法，也讓這首歌變得更親密、更溫暖。若我最重要的人或事物永遠消失了呢？我想，我很可能會在空蕩的房間裡，再次唱起這首歌。',
-        spotifyUri: 'spotify:track:4B7sjB3lJPHCFJcVfCCe0R'
+        spotifyUri: 'spotify:track:7xWKGIFGLxBJAyGSus7BOJ'
       },
       {
         id: 'you',
         title: 'You',
         duration: '4:41',
         description: '和 Shy Carter 一起寫詞是非常美好的回憶。他讓我有勇氣保持純粹的自己，並唱出自己真正想聽到的聲音，這首歌就是成果。在 R&B 律動裡，充滿了正向、令人振奮的訊息，這正是我渴望從音樂中聽見的。',
-        spotifyUri: 'spotify:track:1TRaHQU0zzR8qkGJHl1TQV'
+        spotifyUri: 'spotify:track:2vQhYhGSBBamRhhJeWprr1'
       },
       {
         id: 'forever-young',
         title: 'Forever Young',
         duration: '3:55',
         description: '關於青春永駐和把握當下的歌曲。',
-        spotifyUri: 'spotify:track:4NQPYfkrWGSKHYMNIXPLiT'
+        spotifyUri: 'spotify:track:3K0Xr4N0ccBKqBBHDARIFy'
       },
       {
         id: 'okay-goodbye',
         title: 'Okay, Goodbye',
         duration: '5:12',
         description: '這同樣是我想聽的音樂。我總是唱著放手的重要性，而這是我目前最愛的一首。我們終將與世上的一切道別，我希望這首音樂拳半的歌，能以輕鬆的感覺陪伴我們渡過這個課題。',
-        spotifyUri: 'spotify:track:2nLtzopw4rPReszdYBJU6h'
+        spotifyUri: 'spotify:track:1Vw0JiY6Jk8vCypHzb3fo4'
       }
     ]
   },
