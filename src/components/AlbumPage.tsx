@@ -1,4 +1,4 @@
-import { Play } from 'lucide-react';
+import { Play, Pause } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from './ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
@@ -108,8 +108,16 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-neutral-700">{song.duration}</span>
-                  <button className="hover:opacity-70 transition-opacity" onClick={() => handlePlaySong(song)}>
-                    <Play className="w-4 h-4 fill-current" />
+                  <button 
+                    className="hover:opacity-70 transition-opacity" 
+                    onClick={() => currentSong?.id === song.id ? handleClosePlayer() : handlePlaySong(song)}
+                    aria-label={currentSong?.id === song.id ? "暫停" : "播放"}
+                  >
+                    {currentSong?.id === song.id ? (
+                      <Pause className="w-4 h-4 fill-current text-green-600" />
+                    ) : (
+                      <Play className="w-4 h-4 fill-current" />
+                    )}
                   </button>
                 </div>
               </div>

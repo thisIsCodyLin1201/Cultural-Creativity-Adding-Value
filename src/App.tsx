@@ -42,7 +42,7 @@ export const albums: Album[] = [
         title: 'Casket Girl',
         duration: '4:05',
         description: '這首歌原本叫〈Basket Boys〉，是為 FIBA 世界盃籃球賽電視轉播創作時寫的。寫在洛杉磯的錄音室裡，不知為何給了我繼續以音樂人身份前進的充足能量。雖然歷經挫折，但最後我還是找到某種希望，這份感受也如實反映在歌曲中。',
-        spotifyUri: 'spotify:track:2J5GK3eYfgYRCqLBfxFi7o'
+        spotifyUri: 'spotify:track:46LSraL1efyLHbM5DehGtN'
       },
       {
         id: 'i-need-u-back',

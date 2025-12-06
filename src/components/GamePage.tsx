@@ -195,11 +195,15 @@ export function GamePage({ album, onBack }: GamePageProps) {
                       Learn More
                     </Button>
                     <button
-                      onClick={() => setCurrentPlayingSong(song)}
+                      onClick={() => currentPlayingSong?.id === song.id ? setCurrentPlayingSong(null) : setCurrentPlayingSong(song)}
                       className="hover:opacity-70 transition-opacity p-1"
-                      aria-label={`播放 ${song.title}`}
+                      aria-label={currentPlayingSong?.id === song.id ? "暫停" : `播放 ${song.title}`}
                     >
-                      <Play className="w-4 h-4 fill-current text-green-600" />
+                      {currentPlayingSong?.id === song.id ? (
+                        <Pause className="w-4 h-4 fill-current text-green-600" />
+                      ) : (
+                        <Play className="w-4 h-4 fill-current text-green-600" />
+                      )}
                     </button>
                   </div>
                 </div>
