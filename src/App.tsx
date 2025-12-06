@@ -62,14 +62,14 @@ export const albums: Album[] = [
         id: 'love-like-this',
         title: 'Love Like This',
         duration: '4:20',
-        description: '描述一種純粹而強烈的愛情感受。',
+        description: '這首歌受到 Gwen Stefani〈Cool〉的啟發，在我腦海裡存在超過七年，是整張專輯裡駔早誕生的作品。我希望在這瘋狂的世界裡，它能讓人感受到想像中的烏托邦氛圍。所謂的『Love Like This』，並非來自身外，而是在我們的內心深處。',
         spotifyUri: 'spotify:track:45uzEq3hAOy8uayrvDLY2C'
       },
       {
         id: 'prema',
         title: 'Prema',
         duration: '4:22',
-        description: '專輯同名曲，探索愛的本質與意義。',
+        description: '我需要一首名為『Prema』的歌，而當我祈求時，神將它賜予我。無論是曲還是詞，彷彿都是由他自己寫出來的。我順從了，作品也就自然成型。在這裡，我與我的『高我』正在自我介紹。',
         spotifyUri: 'spotify:track:0IByNT868RxZwmcj1rQgno'
       },
       {
@@ -90,7 +90,7 @@ export const albums: Album[] = [
         id: 'forever-young',
         title: 'Forever Young',
         duration: '3:55',
-        description: '關於青春永駐和把握當下的歌曲。',
+        description: '在里島時，這段旋律就這樣流入我的體內，我終於相信自己能完成這張專輯。它就像缺失的最後一塊拼圖。如同〈Prema〉，它幾乎是自己成的，我則在其中唱著這段神聖的體驗。不必再憂慮了，這是值得慶祝的一刻。',
         spotifyUri: 'spotify:track:3K0Xr4N0ccBKqBBHDARIFy'
       },
       {
@@ -106,41 +106,88 @@ export const albums: Album[] = [
     id: 'love-all-serve-all',
     name: 'LOVE ALL SERVE ALL',
     coverImage: image_2,
-    concept: '這張專輯代表著愛與服務的精神，藤井風用音樂傳達對世界的關懷與愛。每一首歌都充滿了溫暖與希望，鼓勵聽眾去愛所有人，服務所有人... read more',
-    fullConcept: '《LOVE ALL SERVE ALL》是藤井風的第二張錄音室專輯，於2022年發行。這張專輯延續了他一貫的音樂風格，融合了靈魂樂、放克和流行音樂元素。專輯的主題圍繞著無條件的愛與服務精神展開，藤井風希望通過音樂傳達一種普世的愛，鼓勵人們以開放的心態去接納和幫助他人。這張專輯不僅在音樂上更加成熟，在歌詞的深度和情感的表達上也達到了新的高度。',
+    concept: '以首張專輯《HELP EVER HURT NEVER》驚豔 J-Pop 樂壇的兩年後，日本天才創作歌手藤井風發布了第二張專輯《LOVE ALL SERVE ALL》，他引用印度教心靈導師賽巴巴的話語作為專輯名稱，亦與前作... read more',
+    fullConcept: '以首張專輯《HELP EVER HURT NEVER》驚豔 J-Pop 樂壇的兩年後，日本天才創作歌手藤井風發布了第二張專輯《LOVE ALL SERVE ALL》，他引用印度教心靈導師賽巴巴的話語作為專輯名稱，亦與前作的專輯名互相呼應。在「愛一切，服務一切」的主題之下，專輯在無拘無束的曲風與歌詞裡，透露出對世間萬物充滿愛的樂天氣息。\n',
     releaseDate: '2022 年 3 月 23 日',
     label: 'HEHN Records / Universal Sigma',
     copyright: '© 2022 UNIVERSAL MUSIC LLC\n℗ 2022 UNIVERSAL MUSIC LLC',
     songs: [
       {
-        id: 'grace',
-        title: 'Grace',
-        duration: '5:01',
-        description: '專輯開場曲，展現恩典與寬容的主題。'
+        id: 'kirari',
+        title: 'きらり',
+        duration: '3:47',
+        description: '專輯開場曲，展現恩典與寬容的主題。',
+        spotifyUri: 'spotify:track:'
       },
       {
-        id: 'damn',
-        title: 'damn',
-        duration: '3:29',
-        description: '一首充滿能量的歌曲，表達內心的掙扎與突破。'
+        id: 'matsuri',
+        title: 'まつり',
+        duration: '3:45',
+        description: '一首充滿能量的歌曲，表達內心的掙扎與突破。',
+        spotifyUri: 'spotify:track:'
       },
       {
         id: 'hedemo-ne-yo',
         title: 'へでもねーよ',
-        duration: '3:45',
-        description: '輕快的旋律傳達不在乎他人眼光的態度。'
+        duration: '3:08',
+        description: '輕快的旋律傳達不在乎他人眼光的態度。',
+        spotifyUri: 'spotify:track:'
       },
       {
-        id: 'kaerou',
-        title: 'カエルーコ',
+        id: 'yaba',
+        title: 'やば',
         duration: '4:18',
-        description: '探討回歸自我與尋找歸屬的主題。'
+        description: '探討回歸自我與尋找歸屬的主題。',
+        spotifyUri: 'spotify:track:'
       },
       {
-        id: 'workin-hard',
-        title: "Workin' Hard",
-        duration: '3:56',
-        description: '致敬努力工作的人們，充滿正能量。'
+        id: 'moeyo',
+        title: "燃えよ",
+        duration: '4:37',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'garden',
+        title: "ガーデン",
+        duration: '3:49',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'damn',
+        title: "damn",
+        duration: '4:19',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'lonely-rhapsody',
+        title: "ロンリーラプソディ",
+        duration: '4:46',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'soredeha',
+        title: "それでは、",
+        duration: '3:50',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'seishin-sick',
+        title: "青春病",
+        duration: '5:24',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'tabiji',
+        title: "旅路",
+        duration: '4:37',
+        description: '致敬努力工作的人們，充滿正能量。',
+        spotifyUri: 'spotify:track:'
       }
     ]
   },
@@ -156,33 +203,80 @@ export const albums: Album[] = [
     songs: [
       {
         id: 'nan-nan',
-        title: 'nan-nan',
-        duration: '4:12',
-        description: '專輯開場曲，充滿能量與節奏感。'
+        title: '何なんw',
+        duration: '5:20',
+        description: '專輯開場曲，充滿能量與節奏感。',
+        spotifyUri: 'spotify:track:'
       },
       {
         id: 'mo-eh-wa',
         title: 'もうええわ',
-        duration: '3:38',
-        description: '表達放下執念，接受現實的豁達心境。'
+        duration: '5:01',
+        description: '表達放下執念，接受現實的豁達心境。',
+        spotifyUri: 'spotify:track:'
       },
       {
         id: 'yasashisa',
         title: '優しさ',
-        duration: '5:03',
-        description: '溫柔動人的抒情歌曲，探討溫柔的力量。'
+        duration: '4:00',
+        description: '溫柔動人的抒情歌曲，探討溫柔的力量。',
+        spotifyUri: 'spotify:track:'
       },
       {
-        id: 'kirari',
-        title: 'キラリ',
-        duration: '4:25',
-        description: '充滿希望與光明的歌曲，鼓勵人們發光發熱。'
+        id: 'kiriganaikara',
+        title: 'キリがないから',
+        duration: '3:37',
+        description: '充滿希望與光明的歌曲，鼓勵人們發光發熱。',
+        spotifyUri: 'spotify:track:'
       },
       {
-        id: 'matsuri',
-        title: 'まつり',
-        duration: '4:47',
-        description: '慶祝生命與喜悅的節慶風格歌曲。'
+        id: 'tsumi-no-kaori',
+        title: '罪の香り',
+        duration: '3:34',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'cho-shinoxtsucyaxtsute',
+        title: '調子のってすちゃって',
+        duration: '4:42',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'tokuninai',
+        title: '特にない',
+        duration: '3:25',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'shinunogaiiwa',
+        title: '死ぬのがいいわ',
+        duration: '3:05',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'kazeyo',
+        title: '風よ',
+        duration: '4:44',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'sayonarabeibe',
+        title: 'さよならベいベ',
+        duration: '4:20',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
+      },
+      {
+        id: 'kaerou',
+        title: '帰ろう',
+        duration: '4:44',
+        description: '慶祝生命與喜悅的節慶風格歌曲。',
+        spotifyUri: 'spotify:track:'
       }
     ]
   }
