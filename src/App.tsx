@@ -11,6 +11,7 @@ export interface Song {
   duration: string;
   description: string;
   spotifyUri?: string;
+  youtubeId?: string;
 }
 
 export interface Album {
@@ -42,63 +43,72 @@ export const albums: Album[] = [
         title: 'Casket Girl',
         duration: '4:05',
         description: '這首歌原本叫〈Basket Boys〉，是為 FIBA 世界盃籃球賽電視轉播創作時寫的。寫在洛杉磯的錄音室裡，不知為何給了我繼續以音樂人身份前進的充足能量。雖然歷經挫折，但最後我還是找到某種希望，這份感受也如實反映在歌曲中。',
-        spotifyUri: 'spotify:track:46LSraL1efyLHbM5DehGtN'
+        spotifyUri: 'spotify:track:46LSraL1efyLHbM5DehGtN',
+        youtubeId: 'gFOu5r-OuQ4'
       },
       {
         id: 'i-need-u-back',
         title: 'I Need U Back',
         duration: '3:06',
         description: '這首歌直接表達了我精疲力竭的狀態，以及對人生新方向的渴望。Jam & Lewis 在 80 年代 末到 90 年代初的製作風格深深啟發了我。宏大的節拍與熱情的旋律，給了我推動這張新專輯必須重拾的能量。它可以說是其中最具個人色彩的一首歌。',
-        spotifyUri: 'spotify:track:2D7Bqzfa2pJqa0LUftrVgx'
+        spotifyUri: 'spotify:track:2D7Bqzfa2pJqa0LUftrVgx',
+        youtubeId: 'ud0lMojStCs'
       },
       {
         id: 'hachiko',
         title: 'Hachikō',
         duration: '4:30',
         description: '這首歌展現了我玩心與挑戰新事物的意願。我從沒試過從電影拍攝開始創作，但製作團隊讓我嘗試，結果成品又酷又有型。『八公』(Hachiko) 就是那隻在主人去世後，仍等候超過九年的忠犬。',
-        spotifyUri: 'spotify:track:3Aj0zsny1zlTLevRxfEEKc'
+        spotifyUri: 'spotify:track:3Aj0zsny1zlTLevRxfEEKc',
+        youtubeId: 'OodEsjZ88TQ'
       },
       {
         id: 'love-like-this',
         title: 'Love Like This',
         duration: '4:20',
         description: '這首歌受到 Gwen Stefani〈Cool〉的啟發，在我腦海裡存在超過七年，是整張專輯裡駔早誕生的作品。我希望在這瘋狂的世界裡，它能讓人感受到想像中的烏托邦氛圍。所謂的『Love Like This』，並非來自身外，而是在我們的內心深處。',
-        spotifyUri: 'spotify:track:45uzEq3hAOy8uayrvDLY2C'
+        spotifyUri: 'spotify:track:45uzEq3hAOy8uayrvDLY2C',
+        youtubeId: 'RoY_ZoWe-eI'
       },
       {
         id: 'prema',
         title: 'Prema',
         duration: '4:22',
         description: '我需要一首名為『Prema』的歌，而當我祈求時，神將它賜予我。無論是曲還是詞，彷彿都是由他自己寫出來的。我順從了，作品也就自然成型。在這裡，我與我的『高我』正在自我介紹。',
-        spotifyUri: 'spotify:track:0IByNT868RxZwmcj1rQgno'
+        spotifyUri: 'spotify:track:0IByNT868RxZwmcj1rQgno',
+        youtubeId: 'UJgPpzZcxGU'
       },
       {
         id: 'it-aint-over',
         title: "It Ain't Over",
         duration: '4:59',
         description: '我從未在自己的作品裡吹奏過薩克斯風，但製作人 250 提出這個想法，也讓這首歌變得更親密、更溫暖。若我最重要的人或事物永遠消失了呢？我想，我很可能會在空蕩的房間裡，再次唱起這首歌。',
-        spotifyUri: 'spotify:track:7xWKGIFGLxBJAyGSus7BOJ'
+        spotifyUri: 'spotify:track:7xWKGIFGLxBJAyGSus7BOJ',
+        youtubeId: 'a2iohBRFrlc'
       },
       {
         id: 'you',
         title: 'You',
         duration: '4:41',
         description: '和 Shy Carter 一起寫詞是非常美好的回憶。他讓我有勇氣保持純粹的自己，並唱出自己真正想聽到的聲音，這首歌就是成果。在 R&B 律動裡，充滿了正向、令人振奮的訊息，這正是我渴望從音樂中聽見的。',
-        spotifyUri: 'spotify:track:2vQhYhGSBBamRhhJeWprr1'
+        spotifyUri: 'spotify:track:2vQhYhGSBBamRhhJeWprr1',
+        youtubeId: 'Pxv7cfxyE7k'
       },
       {
         id: 'forever-young',
         title: 'Forever Young',
         duration: '3:55',
         description: '在里島時，這段旋律就這樣流入我的體內，我終於相信自己能完成這張專輯。它就像缺失的最後一塊拼圖。如同〈Prema〉，它幾乎是自己成的，我則在其中唱著這段神聖的體驗。不必再憂慮了，這是值得慶祝的一刻。',
-        spotifyUri: 'spotify:track:3K0Xr4N0ccBKqBBHDARIFy'
+        spotifyUri: 'spotify:track:3K0Xr4N0ccBKqBBHDARIFy',
+        youtubeId: 'tU953HcYdxU'
       },
       {
         id: 'okay-goodbye',
         title: 'Okay, Goodbye',
         duration: '5:12',
         description: '這同樣是我想聽的音樂。我總是唱著放手的重要性，而這是我目前最愛的一首。我們終將與世上的一切道別，我希望這首音樂拳半的歌，能以輕鬆的感覺陪伴我們渡過這個課題。',
-        spotifyUri: 'spotify:track:1Vw0JiY6Jk8vCypHzb3fo4'
+        spotifyUri: 'spotify:track:1Vw0JiY6Jk8vCypHzb3fo4',
+        youtubeId: 'EAtRDZQLsgk'
       }
     ]
   },
@@ -117,77 +127,88 @@ export const albums: Album[] = [
         title: 'きらり',
         duration: '3:47',
         description: '專輯開場曲，展現恩典與寬容的主題。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'TcLLpZBWsck'
       },
       {
         id: 'matsuri',
         title: 'まつり',
         duration: '3:45',
         description: '一首充滿能量的歌曲，表達內心的掙扎與突破。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'NwOvu-j_WjY'
       },
       {
         id: 'hedemo-ne-yo',
         title: 'へでもねーよ',
         duration: '3:08',
         description: '輕快的旋律傳達不在乎他人眼光的態度。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: '51jx8ilwM5Q'
       },
       {
         id: 'yaba',
         title: 'やば',
         duration: '4:18',
         description: '探討回歸自我與尋找歸屬的主題。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: '7xbokCesviM'
       },
       {
         id: 'moeyo',
         title: "燃えよ",
         duration: '4:37',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'rZxR9bpsYLU'
       },
       {
         id: 'garden',
         title: "ガーデン",
         duration: '3:49',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'vkPfKnUaq5k'
       },
       {
         id: 'damn',
         title: "damn",
         duration: '4:19',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'yP7K2lXr6GA'
       },
       {
         id: 'lonely-rhapsody',
         title: "ロンリーラプソディ",
         duration: '4:46',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'I3oUsW9bXvQ'
       },
       {
         id: 'soredeha',
         title: "それでは、",
         duration: '3:50',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: '1cXlo7vkxhE'
       },
       {
         id: 'seishin-sick',
         title: "青春病",
         duration: '5:24',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'kQvT37OzkP8'
       },
       {
         id: 'tabiji',
         title: "旅路",
         duration: '4:37',
         description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: '29p8FvT_puU'
       }
     ]
   },
@@ -206,77 +227,88 @@ export const albums: Album[] = [
         title: '何なんw',
         duration: '5:20',
         description: '專輯開場曲，充滿能量與節奏感。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'Nt6ZwuVzOS4'
       },
       {
         id: 'mo-eh-wa',
         title: 'もうええわ',
         duration: '5:01',
         description: '表達放下執念，接受現實的豁達心境。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'y4FYCJRjHBg'
       },
       {
         id: 'yasashisa',
         title: '優しさ',
         duration: '4:00',
         description: '溫柔動人的抒情歌曲，探討溫柔的力量。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'vzhTpIIQR5I'
       },
       {
         id: 'kiriganaikara',
         title: 'キリがないから',
         duration: '3:37',
         description: '充滿希望與光明的歌曲，鼓勵人們發光發熱。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: '9f-tksBZ1Wk'
       },
       {
         id: 'tsumi-no-kaori',
         title: '罪の香り',
         duration: '3:34',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'Ppf9IQgVarU'
       },
       {
-        id: 'cho-shinoxtsucyaxtsute',
+        id: 'cho-si-noccha-te',
         title: '調子のってすちゃって',
         duration: '4:42',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'ihdYF6enCsU'
       },
       {
         id: 'tokuninai',
         title: '特にない',
         duration: '3:25',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'VsmToj4IyPw'
       },
       {
         id: 'shinunogaiiwa',
         title: '死ぬのがいいわ',
         duration: '3:05',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'dawrQnvwMTY'
       },
       {
         id: 'kazeyo',
         title: '風よ',
         duration: '4:44',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'AmF0xNMRaP0'
       },
       {
-        id: 'sayonarabeibe',
+        id: 'sayonara-baby',
         title: 'さよならベいベ',
         duration: '4:20',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'zXeusg_KEXY'
       },
       {
         id: 'kaerou',
         title: '帰ろう',
         duration: '4:44',
         description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:'
+        spotifyUri: 'spotify:track:',
+        youtubeId: 'goU1Ei8I8uk'
       }
     ]
   }

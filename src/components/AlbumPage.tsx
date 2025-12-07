@@ -36,7 +36,7 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
       <div className="mb-8">
         <Select
           value={album.id}
-          onValueChange={(value) => {
+          onValueChange={(value: string) => {
             const newAlbum = albums.find((a) => a.id === value);
             if (newAlbum) onAlbumChange(newAlbum);
           }}
