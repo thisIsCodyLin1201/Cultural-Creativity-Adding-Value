@@ -1,10 +1,10 @@
-import { Play } from 'lucide-react';
+import { Play, Pause } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from './ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from './ui/dialog';
 import { Album, Song } from '../App';
-import { MusicPlayer } from './MusicPlayer';
+import { SpotifyPlayer } from './SpotifyPlayer';
 
 interface AlbumPageProps {
   album: Album;
@@ -21,19 +21,22 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
     setCurrentSong(song);
   };
 
+  const handleClosePlayer = () => {
+    setCurrentSong(null);
+  };
+
   return (
     <div className="max-w-7xl mx-auto p-8">
-      <MusicPlayer 
-        currentSong={currentSong} 
-        artistName="藤井風" 
-        albumName={album.name}
+      <SpotifyPlayer 
+        currentSong={currentSong}
+        onClose={handleClosePlayer}
       />
       
       {/* Header */}
       <div className="mb-8">
         <Select
           value={album.id}
-          onValueChange={(value) => {
+          onValueChange={(value: string) => {
             const newAlbum = albums.find((a) => a.id === value);
             if (newAlbum) onAlbumChange(newAlbum);
           }}
@@ -105,8 +108,16 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="text-neutral-700">{song.duration}</span>
-                  <button className="hover:opacity-70 transition-opacity" onClick={() => handlePlaySong(song)}>
-                    <Play className="w-4 h-4 fill-current" />
+                  <button 
+                    className="hover:opacity-70 transition-opacity" 
+                    onClick={() => currentSong?.id === song.id ? handleClosePlayer() : handlePlaySong(song)}
+                    aria-label={currentSong?.id === song.id ? "暫停" : "播放"}
+                  >
+                    {currentSong?.id === song.id ? (
+                      <Pause className="w-4 h-4 fill-current text-green-600" />
+                    ) : (
+                      <Play className="w-4 h-4 fill-current" />
+                    )}
                   </button>
                 </div>
               </div>
