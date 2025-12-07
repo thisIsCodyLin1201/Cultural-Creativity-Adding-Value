@@ -10,6 +10,7 @@ export interface Song {
   title: string;
   duration: string;
   description: string;
+  questionText?: string;
   spotifyUri?: string;
   youtubeId?: string;
 }

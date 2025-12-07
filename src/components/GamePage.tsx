@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import { Play, Pause, Volume2 } from 'lucide-react';
 import { Button } from './ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from './ui/dialog';
 import { Album, Song } from '../App';
@@ -15,9 +14,6 @@ export function GamePage({ album, onBack }: GamePageProps) {
   const [score, setScore] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [showResult, setShowResult] = useState(false);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [currentTime, setCurrentTime] = useState(0);
-  const [duration] = useState(30);
   const [gameQuestions, setGameQuestions] = useState<Array<{
     correctSong: Song;
     options: Song[];
@@ -31,11 +27,18 @@ export function GamePage({ album, onBack }: GamePageProps) {
     setGameQuestions(questions);
   }, [album]);
 
+  // Auto-play current question's song
+  useEffect(() => {
+    if (gameQuestions.length > 0 && currentQuestion < gameQuestions.length) {
+      setCurrentPlayingSong(gameQuestions[currentQuestion].correctSong);
+    }
+  }, [currentQuestion, gameQuestions]);
+
   const generateQuestions = (album: Album) => {
     const questions = [];
     const shuffledSongs = [...album.songs].sort(() => Math.random() - 0.5);
 
-    for (let i = 0; i < Math.min(9, album.songs.length); i++) {
+    for (let i = 0; i < album.songs.length; i++) {
       const correctSong = shuffledSongs[i];
       const otherSongs = album.songs.filter(s => s.id !== correctSong.id);
       const wrongAnswers = otherSongs.sort(() => Math.random() - 0.5).slice(0, 3);
@@ -63,13 +66,11 @@ export function GamePage({ album, onBack }: GamePageProps) {
         setCurrentQuestion(currentQuestion + 1);
         setSelectedAnswer(null);
         setShowResult(false);
-        setCurrentTime(0);
+      } else {
+        // 遊戲結束，停止音樂
+        setCurrentPlayingSong(null);
       }
     }, 2000);
-  };
-
-  const togglePlay = () => {
-    setIsPlaying(!isPlaying);
   };
 
   if (gameQuestions.length === 0) {
@@ -105,37 +106,8 @@ export function GamePage({ album, onBack }: GamePageProps) {
             <div className="bg-neutral-200 rounded-lg p-6 mb-6">
               <h2 className="mb-4">遊戲式互動體驗</h2>
               <p className="text-sm text-neutral-700 mb-4">
-                無論是曲調是運是的，仿彿歸走出牙自己送出來的。我間碰双了，作品也就自然成型。在這裡，我會拿的「高我」正在自我介紹。
+                {currentQ.correctSong.questionText || currentQ.correctSong.description}
               </p>
-              
-              {/* Audio Player */}
-              <div className="bg-neutral-300 rounded-lg p-4 mb-4">
-                <div className="flex items-center gap-4 mb-3">
-                  <button
-                    onClick={togglePlay}
-                    className="w-8 h-8 rounded-full bg-white flex items-center justify-center hover:bg-neutral-100 transition-colors"
-                  >
-                    {isPlaying ? (
-                      <Pause className="w-4 h-4" />
-                    ) : (
-                      <Play className="w-4 h-4 ml-0.5" />
-                    )}
-                  </button>
-                  <div className="flex-1">
-                    <div className="flex items-center gap-2 text-xs text-neutral-700">
-                      <span>{Math.floor(currentTime / 60)}:{(currentTime % 60).toString().padStart(2, '0')}</span>
-                      <div className="flex-1 h-1 bg-neutral-400 rounded-full overflow-hidden">
-                        <div
-                          className="h-full bg-neutral-700 transition-all"
-                          style={{ width: `${(currentTime / duration) * 100}%` }}
-                        />
-                      </div>
-                      <span>{Math.floor(duration / 60)}:{(duration % 60).toString().padStart(2, '0')}</span>
-                    </div>
-                  </div>
-                  <Volume2 className="w-5 h-5 text-neutral-700" />
-                </div>
-              </div>
 
               {/* Answer Options */}
               <div className="grid grid-cols-2 gap-3">
@@ -194,17 +166,6 @@ export function GamePage({ album, onBack }: GamePageProps) {
                     >
                       Learn More
                     </Button>
-                    <button
-                      onClick={() => currentPlayingSong?.id === song.id ? setCurrentPlayingSong(null) : setCurrentPlayingSong(song)}
-                      className="hover:opacity-70 transition-opacity p-1"
-                      aria-label={currentPlayingSong?.id === song.id ? "暫停" : `播放 ${song.title}`}
-                    >
-                      {currentPlayingSong?.id === song.id ? (
-                        <Pause className="w-4 h-4 fill-current text-green-600" />
-                      ) : (
-                        <Play className="w-4 h-4 fill-current text-green-600" />
-                      )}
-                    </button>
                   </div>
                 </div>
               ))}
