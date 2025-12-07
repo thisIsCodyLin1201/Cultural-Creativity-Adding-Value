@@ -41,7 +41,7 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
             if (newAlbum) onAlbumChange(newAlbum);
           }}
         >
-          <SelectTrigger className="w-48 bg-neutral-200">
+          <SelectTrigger className="w-64 bg-neutral-200">
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
