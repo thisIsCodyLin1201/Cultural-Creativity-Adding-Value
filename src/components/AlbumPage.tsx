@@ -1,5 +1,5 @@
 import { Play, Pause } from 'lucide-react';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from './ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from './ui/dialog';
@@ -16,6 +16,11 @@ interface AlbumPageProps {
 export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPageProps) {
   const [showFullConcept, setShowFullConcept] = useState(false);
   const [currentSong, setCurrentSong] = useState<Song | null>(null);
+
+  // 當專輯切換時停止音樂
+  useEffect(() => {
+    setCurrentSong(null);
+  }, [album.id]);
 
   const handlePlaySong = (song: Song) => {
     setCurrentSong(song);
@@ -41,7 +46,7 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
             if (newAlbum) onAlbumChange(newAlbum);
           }}
         >
-          <SelectTrigger className="w-48 bg-neutral-200">
+          <SelectTrigger className="w-64 bg-neutral-200">
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
@@ -95,7 +100,7 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
 
         {/* Right side - Song List */}
         <div className="bg-neutral-200 rounded-lg p-6">
-          <h2 className="mb-4">隨列專輯歌曲供使用者自由選擇</h2>
+          <h2 className="mb-4 text-lg font-semibold">專輯歌曲供使用者自由播放</h2>
           <div className="space-y-2">
             {album.songs.map((song, index) => (
               <div

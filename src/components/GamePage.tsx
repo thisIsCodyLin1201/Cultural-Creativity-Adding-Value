@@ -103,8 +103,17 @@ export function GamePage({ album, onBack }: GamePageProps) {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Left side - Game */}
           <div className="bg-white rounded-lg shadow-sm p-8">
+            {/* Album Cover */}
+            <div className="mb-6">
+              <img
+                src={album.coverImage}
+                alt={album.name}
+                className="w-full h-auto object-cover rounded-lg"
+                style={{ opacity: 0.4 }}
+              />
+            </div>
+            
             <div className="bg-neutral-200 rounded-lg p-6 mb-6">
-              <h2 className="mb-4">遊戲式互動體驗</h2>
               <p className="text-sm text-neutral-700 mb-4">
                 {currentQ.correctSong.questionText || currentQ.correctSong.description}
               </p>
