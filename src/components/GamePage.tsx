@@ -104,7 +104,6 @@ export function GamePage({ album, onBack }: GamePageProps) {
           {/* Left side - Game */}
           <div className="bg-white rounded-lg shadow-sm p-8">
             <div className="bg-neutral-200 rounded-lg p-6 mb-6">
-              <h2 className="mb-4">遊戲式互動體驗</h2>
               <p className="text-sm text-neutral-700 mb-4">
                 {currentQ.correctSong.questionText || currentQ.correctSong.description}
               </p>

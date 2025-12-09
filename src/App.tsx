@@ -127,88 +127,88 @@ export const albums: Album[] = [
         id: 'kirari',
         title: 'きらり',
         duration: '3:47',
-        description: '專輯開場曲，展現恩典與寬容的主題。',
-        spotifyUri: 'spotify:track:',
+        description: '多虧 HONDA 廣告，這首歌成為了我最多人認識的作品。很幸運地，這是一首能代表我自己、又很輕快開心的 pop song。我一直在尋找能被大眾喜愛的作品，就如副歌歌詞一樣，“どこにいたの 探してたよ”（你一直在哪裡呀 我找了很久了）！',
+        questionText: '很幸運地，這是一首能代表我自己、又很輕快開心的 pop song。',
         youtubeId: 'TcLLpZBWsck'
       },
       {
         id: 'matsuri',
         title: 'まつり',
         duration: '3:45',
-        description: '一首充滿能量的歌曲，表達內心的掙扎與突破。',
-        spotifyUri: 'spotify:track:',
+        description: '感覺『まつり』是我第二首出道曲，我把我現在能做的音樂和能說的話都放進了這首歌。即使未來如何，『まつり』訴說的是不會動搖的人生宗旨，我想有人在我的葬禮播放這首歌。人生的好、壞事都值得慶祝。我們要擁抱和接受人生所有事情，它們全是宇宙給予我們的禮物。',
+        questionText: '人生的好、壞事都值得慶祝。我們要擁抱和接受人生所有事情，它們全是宇宙給予我們的禮物。',
         youtubeId: 'NwOvu-j_WjY'
       },
       {
         id: 'hedemo-ne-yo',
         title: 'へでもねーよ',
         duration: '3:08',
-        description: '輕快的旋律傳達不在乎他人眼光的態度。',
-        spotifyUri: 'spotify:track:',
+        description: '這個版本就像俯瞰當時的衝動，比較酷。啊，我也變成大人了。',
+        questionText: '這個版本就像俯瞰當時的衝動，比較酷。啊，我也變成大人了。',
         youtubeId: '51jx8ilwM5Q'
       },
       {
         id: 'yaba',
         title: 'やば',
         duration: '4:18',
-        description: '探討回歸自我與尋找歸屬的主題。',
-        spotifyUri: 'spotify:track:',
+        description: '歌詞大概是天使的自己和惡魔的自己在吵架。不過怎樣解讀也可以啦，所以請依照自己的感覺解讀～',
+        questionText: '歌詞大概是天使的自己和惡魔的自己在吵架。不過怎樣解讀也可以啦，所以請依照自己的感覺解讀～',
         youtubeId: '7xbokCesviM'
       },
       {
         id: 'moeyo',
         title: "燃えよ",
         duration: '4:37',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '在人生裡我們會遇到難捱的日子，但我們並不孤單。所以請抬起頭，往天空燃燒自己。這首歌很年輕、很有熱誠，就像十七歲的自己。所以我要保護他，保護這首歌。',
+        questionText: '在人生裡我們會遇到難捱的日子，但我們並不孤單。所以請抬起頭，往天空燃燒自己。',
         youtubeId: 'rZxR9bpsYLU'
       },
       {
         id: 'garden',
         title: "ガーデン",
         duration: '3:49',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '推出首張專輯後，我有點燃燒殆盡。寫這首歌讓我獲得力量，緩緩前進。這首歌令我想像到在天晴的庭園，為鮮花和植物澆水的風景。Yaffle 的編曲讓『ガーデン』有福音音樂（Gospel）的味道，很 chill 又很崇高、也是本作的轉捩點。',
+        questionText: '寫這首歌讓我獲得力量，緩緩前進。這首歌令我想像到在天晴的庭園，為鮮花和植物澆水的風景。',
         youtubeId: 'vkPfKnUaq5k'
       },
       {
         id: 'damn',
         title: "damn",
         duration: '4:19',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '在我的印象中，這首歌是有點懷舊（nostalgic）的青春 pop/rock song，不過 Yaffle 讓它更 urban，是一個開心的驚喜。愛上一個人、彆扭、糾結、自虐，結局還是要先自己愛自己，damn it！',
+        questionText: '在我的印象中，這首歌是有點懷舊（nostalgic）的青春 pop/rock song，不過 Yaffle 讓它更 urban，是一個開心的驚喜。',
         youtubeId: 'yP7K2lXr6GA'
       },
       {
         id: 'lonely-rhapsody',
         title: "ロンリーラプソディ",
         duration: '4:46',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '我也不太知道什麼是狂想曲。不過旋律很自由、我行我素，所以曲名應該沒有錯。若黃昏或深夜時你在街上徘徊，這首歌可以陪伴孤獨的你。',
+        questionText: '若黃昏或深夜時你在街上徘徊，這首歌可以陪伴孤獨的你。',
         youtubeId: 'I3oUsW9bXvQ'
       },
       {
         id: 'soredeha',
         title: "それでは、",
         duration: '3:50',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '我想寫一首像電影歌曲的作品。在一個寒冷的夜晚，我從天上接到這首歌。我想跟大家分享這首歌帶來的閃爍靈感。',
+        questionText: '在一個寒冷的夜晚，我從天上接到這首歌。我想跟大家分享這首歌帶來的閃爍靈感。',
         youtubeId: '1cXlo7vkxhE'
       },
       {
         id: 'seishin-sick',
         title: "青春病",
         duration: '5:24',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '以為自己跨過了，但還是會再次患上青春病。大概就是在忘記的時候再次襲來。',
+        questionText: '以為自己跨過了，但還是會再次患上青春病。大概就是在忘記的時候再次襲來。',
         youtubeId: 'kQvT37OzkP8'
       },
       {
         id: 'tabiji',
         title: "旅路",
         duration: '4:37',
-        description: '致敬努力工作的人們，充滿正能量。',
-        spotifyUri: 'spotify:track:',
+        description: '「旅路」是「像一天完結之時美麗的夕陽，沒有歌比它更適合作為專輯結尾。無論發生多少事，總有一天一定會愛著所有事物。」',
+        questionText: '「無論發生多少事，總有一天一定會愛著所有事物。」',
         youtubeId: '29p8FvT_puU'
       }
     ]
@@ -227,88 +227,88 @@ export const albums: Album[] = [
         id: 'nan-nan',
         title: '何なんw',
         duration: '5:20',
-        description: '專輯開場曲，充滿能量與節奏感。',
-        spotifyUri: 'spotify:track:',
+        description: '藤井風的出道單曲〈何なんｗ〉靈感來自他的口頭禪「什麼東西（何なん）」，歌名中特意加入日本網絡用語「w」，既帶有「笑」的輕鬆意味，也隱含一絲「嗤之以鼻」的趣味，這是因為藤井風想探討「尋找自我」的主題。藤井風透過輕鬆且淺顯的表達方式，巧妙地傳遞出在黑暗中尋找光明、在絕望中尋求希望的深刻訊息。',
+        questionText: '透過輕鬆且淺顯的表達方式，巧妙地傳遞出在黑暗中尋找光明、在絕望中尋求希望的深刻訊息。',
         youtubeId: 'Nt6ZwuVzOS4'
       },
       {
         id: 'mo-eh-wa',
         title: 'もうええわ',
         duration: '5:01',
-        description: '表達放下執念，接受現實的豁達心境。',
-        spotifyUri: 'spotify:track:',
+        description: '伴隨著受到嘻哈曲風影響的曲調，表現出有點骯髒、黑暗、惡劣的世界觀。以『從俗世、執著中得到解放』為隱藏主題，向人生中各式各樣負面的能量說『已經夠了，可以了唷』的，自由的歌。',
+        questionText: '伴隨著受到嘻哈曲風影響的曲調，表現出有點骯髒、黑暗、惡劣的世界觀。',
         youtubeId: 'y4FYCJRjHBg'
       },
       {
         id: 'yasashisa',
         title: '優しさ',
         duration: '4:00',
-        description: '溫柔動人的抒情歌曲，探討溫柔的力量。',
-        spotifyUri: 'spotify:track:',
+        description: '想表達 ‘be kindness to others and kindness to oneself’ ，就是希望所有人能保持善良，對人有同理心，好好善待他人。',
+        questionText: '‘be kindness to others and kindness to oneself',
         youtubeId: 'vzhTpIIQR5I'
       },
       {
         id: 'kiriganaikara',
         title: 'キリがないから',
         duration: '3:37',
-        description: '充滿希望與光明的歌曲，鼓勵人們發光發熱。',
-        spotifyUri: 'spotify:track:',
+        description: '給人緊張感的貝斯聲，與陷阱音樂風的節奏交織。Yaffle 大師的編曲帶來冷徹感，是充滿了速度感且讓人情緒高漲的帥氣樂曲。這是一首宣示要斬斷不必要事物，不畏懼變化，並持續進化下去的，下定決心的歌。',
+        questionText: '這是一首宣示要斬斷不必要事物，不畏懼變化，並持續進化下去的，下定決心的歌。',
         youtubeId: '9f-tksBZ1Wk'
       },
       {
         id: 'tsumi-no-kaori',
         title: '罪の香り',
         duration: '3:34',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: 'There is a lot of musical flavors I’ll say. 前衛搖滾、爵士、拉丁風等等，散發著各種氣味的曲調是壓倒性地突出，是唱出對罪惡的恐懼的樂曲。也因為是專輯中唯一加入銅管樂器合奏的歌，完成了洋溢熱氣、現場感、充滿熱度的歌曲。',
+        questionText: '前衛搖滾、爵士、拉丁風等等，散發著各種氣味的曲調是壓倒性地突出，是唱出對罪惡的恐懼的樂曲。',
         youtubeId: 'Ppf9IQgVarU'
       },
       {
         id: 'cho-si-noccha-te',
         title: '調子のってすちゃって',
         duration: '4:42',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: '這是一首成熟取向的慢板抒情歌，搭配幽默的歌詞，一點一點地逐步將歌曲情緒氣氛堆疊起來，是一首越咀嚼越有味道的歌曲。總之我想做出讓人從曲名想像不到的，成熟韻味的歌曲。「既然能寫出這種像是在告誡自己般的歌曲，應該代表我還沒怎麼得意忘形吧？」我要這樣想。',
+        questionText: '這是一首成熟取向的慢板抒情歌，搭配幽默的歌詞，一點一點地逐步將歌曲情緒氣氛堆疊起來。',
         youtubeId: 'ihdYF6enCsU'
       },
       {
         id: 'tokuninai',
         title: '特にない',
         duration: '3:25',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: '意識到 Lo-Fi Hip Hop 特有的舒適感、溫暖感，是成為專輯轉折的一首歌。使用日文與英文混合的歌詞，將「知足」的精神平淡地，並且確實地唱出來，我是這麼打算的。',
+        questionText: '意識到 Lo-Fi Hip Hop 特有的舒適感、溫暖感，是成為專輯轉折的一首歌。',
         youtubeId: 'VsmToj4IyPw'
       },
       {
         id: 'shinunogaiiwa',
         title: '死ぬのがいいわ',
         duration: '3:05',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: '這首歌我會說它既瘋狂又獨特，伴隨 Trap 節奏，我愛這首歌。來到東京後再買東西回家的路上，「與其要就這樣跟你分開，我寧可去死。」這樣的句子突然從天而降。雖然我覺得不管是歌詞還是旋律都很昭和風，但是因為搭配了現代感的陷阱音樂風節奏，所以成就出一首絕妙有趣又有個性的歌曲，超滿足！',
+        questionText: '雖然我覺得不管是歌詞還是旋律都很昭和風，但是因為搭配了現代感的陷阱音樂風節奏，所以成就出一首絕妙有趣又有個性的歌曲，超滿足！',
         youtubeId: 'dawrQnvwMTY'
       },
       {
         id: 'kazeyo',
         title: '風よ',
         duration: '4:44',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: '是將我自己的音樂啟蒙之一，也就是昭和歌謠的韻味開到最大的一首歌。Yaffle 大師對這首歌做了現代的解釋後，盡可能刪去不必要元素的簡單編曲，將這首歌曲的哀愁感又提升到了更高的境界。將神比喻為吹拂的風，期望神能夠引導我的祈禱之歌。',
+        questionText: '將神比喻為吹拂的風，期望神能夠引導我的祈禱之歌。',
         youtubeId: 'AmF0xNMRaP0'
       },
       {
         id: 'sayonara-baby',
         title: 'さよならベいベ',
         duration: '4:20',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: 'This is straightforward rock, Japanese Rock song. 離開家鄉前往東京的心情，要寫成歌留下來比較好，得到這樣的建議，我自己也這樣覺得。但是沒想到的是，會做成這麼搖滾風的歌曲，這是我連想都沒想過的事。是一首在專輯內散發著異彩，真實的離鄉上東京打拼的歌曲。',
+        questionText: '是一首在專輯內散發著異彩，真實的離鄉上東京打拼的歌曲。',
         youtubeId: 'zXeusg_KEXY'
       },
       {
         id: 'kaerou',
         title: '帰ろう',
         duration: '4:44',
-        description: '慶祝生命與喜悅的節慶風格歌曲。',
-        spotifyUri: 'spotify:track:',
+        description: '對於在這之前都是用亂七八糟的語言在寫歌的自己而言，這首歌的副歌旋律，事隨著日文歌詞降臨這件事，成為了促使我開始寫日文歌的原點。為了邁向死亡，該如何活著？將人生與回家的路途重疊在一起，我進行了自問自答。為首張專輯做結束的歌曲，就只能是這首歌！',
+        questionText: '為了邁向死亡，該如何活著？將人生與回家的路途重疊在一起，我進行了自問自答。',
         youtubeId: 'goU1Ei8I8uk'
       }
     ]
