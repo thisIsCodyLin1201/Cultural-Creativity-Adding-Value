@@ -95,7 +95,7 @@ export function AlbumPage({ album, onStartGame, onAlbumChange, albums }: AlbumPa
 
         {/* Right side - Song List */}
         <div className="bg-neutral-200 rounded-lg p-6">
-          <h2 className="mb-4">隨列專輯歌曲供使用者自由選擇</h2>
+          <h2 className="mb-4 text-lg font-semibold">隨列專輯歌曲供使用者自由選擇</h2>
           <div className="space-y-2">
             {album.songs.map((song, index) => (
               <div
